@@ -53,6 +53,10 @@
             "tip":"Bahasa",
             "add":"Tambahkan bahasa anda"
         },
+        "hid":{
+            "loop_block_enable":"Benarkan Kitaran HID",
+            "loop_block_disable":"Lumpuhkan Kitaran HID"		  			   
+        },
         "mouse":{
             "tip":"Tetikus",
             "title":"Tetapan tetikus",
@@ -89,7 +93,8 @@
             "tip":"Tukar",
             "choose_a_model":"Pilih model",
             "choose_a_channel":"Pilih saluran",
-            "config": "Tukar konfigurasi"
+            "config": "Tukar konfigurasi",
+			"no_model_selected": "Tiada model dipilih"										
         },
         "text":{
             "tip":"Teks",
@@ -134,7 +139,9 @@
             "resolution":"Resolusi",
             "volume":"Kelantangan",
             "refresh":"Selepas mengklik butang tutup, halaman akan dimuat semula secara automatik selepas 3 saat dan meneruskan operasi seperti biasa.",
-            "snapshot": "Tangkap gambar"									   
+            "snapshot": "Tangkap gambar",									   
+			"start_record" : "Mula merakam",
+			"stop_record" : "Hentikan rakaman"
         },
         "setting":{
             "tip":"Tetapan",
